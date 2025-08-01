@@ -1,0 +1,89 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <FileVersion>1.0.0.0</FileVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1f1dc52a-9687-4093-b140-44546b39687d}</ProjectGuid>
+    <SubObjectsSortedByName>True</SubObjectsSortedByName>
+    <DownloadApplicationInfo>true</DownloadApplicationInfo>
+    <WriteProductVersion>true</WriteProductVersion>
+    <GenerateTpy>false</GenerateTpy>
+    <Name>Tc3_AlgoInterfaces</Name>
+    <ProgramVersion>3.1.4024.0</ProgramVersion>
+    <Application>{c8cf7e50-b220-4546-835d-60a6fe46480f}</Application>
+    <TypeSystem>{f426f9cc-fc34-43a8-8a64-4d57cadd1930}</TypeSystem>
+    <Implicit_Task_Info>{b62777f1-c363-42db-8995-4898491035a7}</Implicit_Task_Info>
+    <Implicit_KindOfTask>{90d63e20-b7c3-443a-84d7-684cffce1406}</Implicit_KindOfTask>
+    <Implicit_Jitter_Distribution>{f0a974a7-9f00-4a25-972f-51ae0ee63576}</Implicit_Jitter_Distribution>
+    <LibraryReferences>{27f6971e-d26d-4ecb-a623-1fca7a183087}</LibraryReferences>
+    <Company>RKe</Company>
+    <Released>false</Released>
+    <Title>Tc3_AlgoInterfaces</Title>
+    <ProjectVersion>0.0.0.1</ProjectVersion>
+    <LibraryCategories>
+      <LibraryCategory xmlns="">
+        <Id>{f4989e8e-47d4-4338-9af0-ff4afed3d496}</Id>
+        <Version>1.0.0.0</Version>
+        <ParentCategory>
+          <Id>{460ee22e-7736-4c09-a31b-671fe22861fa}</Id>
+        </ParentCategory>
+        <DefaultName>Core</DefaultName>
+      </LibraryCategory>
+      <LibraryCategory xmlns="">
+        <Id>{460ee22e-7736-4c09-a31b-671fe22861fa}</Id>
+        <Version>1.0.0.0</Version>
+        <DefaultName>ApplicationCommon</DefaultName>
+      </LibraryCategory>
+    </LibraryCategories>
+    <SelectedLibraryCategories>
+      <Id xmlns="">{f4989e8e-47d4-4338-9af0-ff4afed3d496}</Id>
+    </SelectedLibraryCategories>
+    <DefaultNamespace>Tc3_AlgoInterfaces</DefaultNamespace>
+    <Placeholder>Tc3_AlgoInterfaces</Placeholder>
+    <Author>Kim Robbens</Author>
+    <Description>Interfaces and wrapper specifically for algorithm uniformity</Description>
+    <CombineIds>true</CombineIds>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="ITFs" />
+    <Folder Include="Project Information" />
+    <Folder Include="Version" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ITFs\IDigest.TcIO">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Project Information\F_GetCompany.TcPOU">
+      <SubType>Code</SubType>
+      <SystemCall>true</SystemCall>
+    </Compile>
+    <Compile Include="Project Information\F_GetTitle.TcPOU">
+      <SubType>Code</SubType>
+      <SystemCall>true</SystemCall>
+    </Compile>
+    <Compile Include="Project Information\F_GetVersion.TcPOU">
+      <SubType>Code</SubType>
+      <SystemCall>true</SystemCall>
+    </Compile>
+    <Compile Include="Version\Global_Version.TcGVL">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ProjectExtensions>
+    <PlcProjectOptions>
+      <XmlArchive>
+  <Data>
+    <o xml:space="preserve" t="OptionKey">
+      <v n="Name">"&lt;ProjectRoot&gt;"</v>
+      <d n="SubKeys" t="Hashtable" />
+      <d n="Values" t="Hashtable" />
+    </o>
+  </Data>
+  <TypeList>
+    <Type n="Hashtable">System.Collections.Hashtable</Type>
+    <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
+    <Type n="String">System.String</Type>
+  </TypeList>
+</XmlArchive>
+    </PlcProjectOptions>
+  </ProjectExtensions>
+</Project>
