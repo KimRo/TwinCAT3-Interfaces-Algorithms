@@ -20,22 +20,14 @@
     <Title>Tc3_AlgoInterfaces</Title>
     <ProjectVersion>0.0.0.1</ProjectVersion>
     <LibraryCategories>
-      <LibraryCategory xmlns="">
-        <Id>{f4989e8e-47d4-4338-9af0-ff4afed3d496}</Id>
+      <LibraryCategory>
+        <Id>{fa264bd9-929d-4635-99b7-29241607fcaf}</Id>
         <Version>1.0.0.0</Version>
-        <ParentCategory>
-          <Id>{460ee22e-7736-4c09-a31b-671fe22861fa}</Id>
-        </ParentCategory>
-        <DefaultName>Core</DefaultName>
-      </LibraryCategory>
-      <LibraryCategory xmlns="">
-        <Id>{460ee22e-7736-4c09-a31b-671fe22861fa}</Id>
-        <Version>1.0.0.0</Version>
-        <DefaultName>ApplicationCommon</DefaultName>
+        <DefaultName>KimRo</DefaultName>
       </LibraryCategory>
     </LibraryCategories>
     <SelectedLibraryCategories>
-      <Id xmlns="">{f4989e8e-47d4-4338-9af0-ff4afed3d496}</Id>
+      <Id>{fa264bd9-929d-4635-99b7-29241607fcaf}</Id>
     </SelectedLibraryCategories>
     <DefaultNamespace>Tc3_AlgoInterfaces</DefaultNamespace>
     <Placeholder>Tc3_AlgoInterfaces</Placeholder>
@@ -71,19 +63,19 @@
   <ProjectExtensions>
     <PlcProjectOptions>
       <XmlArchive>
-  <Data>
-    <o xml:space="preserve" t="OptionKey">
+        <Data>
+          <o xml:space="preserve" t="OptionKey">
       <v n="Name">"&lt;ProjectRoot&gt;"</v>
       <d n="SubKeys" t="Hashtable" />
       <d n="Values" t="Hashtable" />
     </o>
-  </Data>
-  <TypeList>
-    <Type n="Hashtable">System.Collections.Hashtable</Type>
-    <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
-    <Type n="String">System.String</Type>
-  </TypeList>
-</XmlArchive>
+        </Data>
+        <TypeList>
+          <Type n="Hashtable">System.Collections.Hashtable</Type>
+          <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
+          <Type n="String">System.String</Type>
+        </TypeList>
+      </XmlArchive>
     </PlcProjectOptions>
   </ProjectExtensions>
 </Project>
